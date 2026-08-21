@@ -1,0 +1,30 @@
+# Project TODO
+
+- [x] Define shared fraud-domain types, API contracts, and configurable rule thresholds.
+- [x] Add Drizzle ORM schema and migration for transactions, incidents, audit logs, circuit breakers, and graph relationships.
+- [x] Implement deterministic in-memory Redis-like sliding-window state for user, IP, device, and merchant velocity counters.
+- [x] Implement normal, card-testing, and flash-sale transaction traffic generators.
+- [x] Implement velocity rules with explainable trigger records and configurable thresholds.
+- [x] Implement EWMA and rolling z-score merchant spike detection with exact LOW, HIGH, and CRITICAL severity labels.
+- [x] Implement isolation-forest-style anomaly scoring and supervised fraud probability inference, preserving POST /predict.
+- [x] Implement the hybrid 0–100 risk engine with exact ALLOW, MONITOR, STEP_UP, and BLOCK decisions.
+- [x] Implement graph-based User → IP → Device → Card → Merchant clustering and suspicious-cluster scoring.
+- [x] Implement the circuit breaker sequence ALLOW → SPIKE DETECTED → RISK EVAL → CRITICAL → TEMPORARY BLOCK → MONITOR → RECOVERY with cooldown and auto-recovery.
+- [x] Implement evidence-bounded explanation and recommended-response generation that cannot override the risk decision.
+- [x] Implement API endpoints for prediction, simulation, dashboard feeds, incidents, and Prometheus-format metrics.
+- [x] Add a true EWMA baseline to spike scoring alongside rolling z-score thresholds.
+- [x] Add the Python Isolation Forest and XGBoost model service with safe core-platform fallback behavior.
+- [x] Enforce and audit the full blocked-merchant transition through MONITOR and RECOVERY before ALLOW.
+- [x] Build a responsive security operations dashboard with live charts, attack panel, threat feed, network view, and incident-detail drawer.
+- [x] Add a heartbeat-compatible demo endpoint and local demo controls without in-process timers.
+- [x] Add unit, integration, and API tests including graceful degradation paths.
+- [x] Write README and architecture/demo/API documentation with Mermaid diagrams.
+- [x] Verify frontend build, backend checks, tests, dashboard rendering, and local demo flow.
+- [x] Persist and test an audit record for every circuit-breaker state transition.
+- [x] Add integration and degradation tests for the end-to-end pipeline, model service, LLM layer, and persistence layer.
+- [x] Run and verify the scripted demo flow end to end.
+- [x] Verify persisted circuit-breaker audit-log records and post-demo incident/metric outcomes.
+- [x] Add explicit integration coverage for the endpoint-to-incident path and unavailable external adapters.
+- [x] Add automated endpoint-to-incident integration coverage and external-adapter fallback tests.
+- [x] Add network-failure and LLM-fallback degradation coverage.
+- [ ] Copy the finished project to the selected GitHub repository, commit, and push the main branch.
