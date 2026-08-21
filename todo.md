@@ -27,4 +27,4 @@
 - [x] Add explicit integration coverage for the endpoint-to-incident path and unavailable external adapters.
 - [x] Add automated endpoint-to-incident integration coverage and external-adapter fallback tests.
 - [x] Add network-failure and LLM-fallback degradation coverage.
-- [ ] Copy the finished project to the selected GitHub repository, commit, and push the main branch.
+- [x] Copy the finished project to the selected GitHub repository, commit, and push the main branch.
